@@ -110,6 +110,7 @@ Memory + chat OpenCode ada di repo terpisah: [`opencode-memory`](https://github.
 - Waybar 0.16.0+ sudah punya module `umbriel/workspaces` dan `umbriel/window` (tidak perlu patch).
 - `enable-bar-scroll = true` → scroll di bar pindah workspace.
 - Layout default `dwindle` (mirip Mango `tile`). Ganti `[layout] mode = "scrolling"` kalau mau layout khas Umbriel/niri.
+- Border jendela dimatikan (`border_width = 0`) — nggak ada ring di sekitar program.
 - Wallpaper & notifikasi tetap sinkron: `swaybg.service` → `orange.png`, Mako → palet yang sama.
 - Screenshot (`Mod+S` dll) tersimpan di `~/Pictures/Screenshots/` dan otomatis masuk clipboard (`image/png`) — tinggal `Ctrl+V`.
 - Tema sistem ikut sinkron: fuzzel (juga dipakai rofimoji), foot, GTK3/4, Mako, dan warna Umbriel pakai palet `orange.png` yang sama.
