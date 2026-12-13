@@ -59,7 +59,8 @@ done
 
 # --- Script pendukung ---
 for name in waybar-cpu waybar-notif waybar-window waybar-focus \
-            rec-toggle clip-show powermenu shot vol-osd sddm-sync setup-qylock; do
+            rec-toggle clip-show powermenu shot vol-osd sddm-sync setup-qylock \
+            papirus-orange; do
     src="$REPO_DIR/bin/$name"
     [[ -f "$src" ]] || continue
     dest="$HOME/.local/bin/$name"
