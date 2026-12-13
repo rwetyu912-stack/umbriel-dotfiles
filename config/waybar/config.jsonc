@@ -62,7 +62,7 @@
 
     "custom/cpu": {
         "exec": "/home/topi/.local/bin/waybar-cpu",
-        "format": "󰍛 {text}",
+        "format": " {text}",
         "interval": 3
     },
 
