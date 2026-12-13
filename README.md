@@ -104,6 +104,7 @@ Di Umbriel, default `Mod+Period` adalah *window-consume-right*. Di repo ini aksi
 - `enable-bar-scroll = true` → scroll di bar pindah workspace.
 - Layout default `dwindle` (mirip Mango `tile`). Ganti `[layout] mode = "scrolling"` kalau mau layout khas Umbriel/niri.
 - Wallpaper & notifikasi tetap sinkron: `swaybg.service` → `orange.png`, Mako → palet yang sama.
+- Screenshot (`Mod+S` dll) tersimpan di `~/Pictures/Screenshots/`.
 - Dependensi script: semua bisa dari pacman — detail & langkahnya di [`docs/DEPENDENCIES.md`](docs/DEPENDENCIES.md).
 - `bin/waybar-window` dan `bin/waybar-focus` memakai IPC Mango (`mmsg`) dan **tidak dipakai** config Umbriel (Waybar pakai module `umbriel/window`). Aman dibiarkan terpasang.
 
