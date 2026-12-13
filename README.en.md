@@ -70,6 +70,10 @@ Change `DP-1` in `[output.DP-1]` if your monitor uses a different name (e.g. `eD
 | Muted text | `#dcbba9` |
 | Unfocused border | `#6b4a3c` |
 | Error / urgent | `#ff8c69` |
+| Right widgets — kernel | `#e8810c` |
+| Right widgets — CPU | `#e37a0d` |
+| Right widgets — RAM | `#d8670a` |
+| Right widgets — clock | `#cb5902` |
 
 Flat look: `corner_radius = 0`, shadows off, blur radius 3 (no glow).
 
