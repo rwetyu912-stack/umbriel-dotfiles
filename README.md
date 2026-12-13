@@ -101,6 +101,10 @@ Flat: `corner_radius = 0`, shadow dimatikan, blur radius 3 (tanpa glow).
 
 Di Umbriel, default `Mod+Period` adalah *window-consume-right*. Di repo ini aksinya di-shift ke `Mod+Shift+.` supaya `Mod+.` bisa dipakai buat emoji picker — sama seperti varian Mango.
 
+## Arsip memory
+
+Memory + chat OpenCode ada di repo terpisah: [`opencode-memory`](https://github.com/rwetyu912-stack/opencode-memory). Tinggal clone + `./restore.sh` di mesin baru.
+
 ## Catatan
 
 - Waybar 0.16.0+ sudah punya module `umbriel/workspaces` dan `umbriel/window` (tidak perlu patch).
