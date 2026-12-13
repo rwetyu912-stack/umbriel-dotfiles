@@ -1,5 +1,7 @@
 # umbriel-dotfiles
 
+[![Umbriel v1](https://img.shields.io/badge/Umbriel-v1.0.0-fbf099?logo=linux&logoColor=110f3d)](https://github.com/noctalia-dev/umbriel) [![Arch Linux](https://img.shields.io/badge/Arch%20Linux-rolling-1794d5?logo=archlinux&logoColor=white)](https://archlinux.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Config desktop **Umbriel v1** (Wayland compositor dari Noctalia) dengan tema flat **orange** — versi rewrite dari [`mango-dotfiles`](https://github.com/rwetyu912-stack/mango-dotfiles).
 
 Tinggal clone, jalankan `install.sh`, lalu pilih Umbriel di display manager. 🧡
