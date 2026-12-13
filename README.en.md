@@ -110,6 +110,7 @@ In Umbriel, `Mod+Period` defaults to *window-consume-right*. This repo moves it 
 - Screenshots (`Mod+S`, etc.) are saved to `~/Pictures/Screenshots/` and auto-copied to the clipboard as `image/png` — just press `Ctrl+V`.
 - System theme is synced too: fuzzel (also used by rofimoji), foot, GTK3/4, Mako, and Umbriel colors share the same `orange.png` palette.
 - Thunar folders (Papirus-Dark) are orange via `bin/papirus-orange` — no sudo.
+- Fuzzel hides `qv4l2`, `qvidcap`, `xgps`, `xgpsspeed`, and `lstopo` via `NoDisplay=true` overrides.
 - All helper-script dependencies come from pacman — see [`docs/DEPENDENCIES.en.md`](docs/DEPENDENCIES.en.md).
 - `bin/waybar-window` and `bin/waybar-focus` use Mango IPC (`mmsg`) and are **not used** by the Umbriel config (Waybar uses `umbriel/window`). Safe to leave installed.
 
