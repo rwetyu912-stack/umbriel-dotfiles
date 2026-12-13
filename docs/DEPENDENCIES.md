@@ -1,5 +1,7 @@
 # Dependensi & cara pasang
 
+[English](DEPENDENCIES.en.md) · [Bahasa Indonesia](DEPENDENCIES.md)
+
 Hasil audit: **semua dependensi inti tersedia di repo official `extra`**. AUR hanya diperlukan kalau mau `rembg` (bisa juga pakai pipx).
 
 ## 1. Umbriel stack — dari pacman ✅
