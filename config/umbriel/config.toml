@@ -150,13 +150,9 @@ default_floating_size_px = { width = 1020, height = 900 }
 "Mod+Shift+Period" = { action = "window-consume-right", repeat = false }
 
 # --- Screenshot (grim + slurp) ---
-"Mod+S" = { action = "spawn /home/topi/.local/bin/shot full", repeat = false }
-"Mod+Shift+S" = { action = "spawn /home/topi/.local/bin/shot full", repeat = false }
+"Mod+S" = { action = "spawn /home/topi/.local/bin/shot", repeat = false }
 "Mod+Alt+S" = { action = "spawn /home/topi/.local/bin/shot window", repeat = false }
 "Mod+Ctrl+S" = { action = "spawn /home/topi/.local/bin/shot select", repeat = false }
-"Print" = { action = "spawn /home/topi/.local/bin/shot full", repeat = false }
-"Ctrl+Print" = { action = "spawn /home/topi/.local/bin/shot full", repeat = false }
-"Alt+Print" = { action = "spawn /home/topi/.local/bin/shot window", repeat = false }
 
 # --- Audio (OSD lewat script sendiri) ---
 "XF86AudioRaiseVolume" = { action = "spawn /home/topi/.local/bin/vol-osd up", allow_when_locked = true }
