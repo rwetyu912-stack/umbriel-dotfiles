@@ -63,17 +63,16 @@ Change `DP-1` in `[output.DP-1]` if your monitor uses a different name (e.g. `eD
 
 | Role | Hex |
 |---|---|
-| Background / backdrop | `#2d120a` |
-| Accent (orange) | `#e8810c` |
-| Secondary accent | `#d36207` |
-| Primary text | `#f3e3d7` |
-| Muted text | `#dcbba9` |
-| Unfocused border | `#6b4a3c` |
-| Error / urgent | `#ff8c69` |
-| Right widgets — kernel | `#e8810c` |
-| Right widgets — CPU | `#e37a0d` |
-| Right widgets — RAM | `#d8670a` |
-| Right widgets — clock | `#cb5902` |
+| Bar background / backdrop | `#2d120a` |
+| Primary text (lightened orange) | `#f8d9b6` |
+| Waybar accent / kernel | `#e8810c` |
+| CPU | `#e37a0d` |
+| RAM | `#d8670a` |
+| Clock | `#cb5902` |
+| Separator | `#b64c03` |
+| Urgent / disconnected | `#eea049` |
+| Umbriel secondary accent | `#d36207` |
+| Umbriel unfocused border | `#6b4a3c` |
 
 Flat look: `corner_radius = 0`, shadows off, blur radius 3 (no glow).
 

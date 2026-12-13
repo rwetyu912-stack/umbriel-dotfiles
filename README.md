@@ -63,17 +63,16 @@ Ganti `DP-1` di `[output.DP-1]` kalau monitor kamu beda (mis. `eDP-1`).
 
 | Peran | Hex |
 |---|---|
-| Background / backdrop | `#2d120a` |
-| Aksen (orange) | `#e8810c` |
-| Aksen sekunder | `#d36207` |
-| Teks utama | `#f3e3d7` |
-| Teks muted | `#dcbba9` |
-| Border unfocused | `#6b4a3c` |
-| Error / urgent | `#ff8c69` |
-| Widget kanan — kernel | `#e8810c` |
-| Widget kanan — CPU | `#e37a0d` |
-| Widget kanan — RAM | `#d8670a` |
-| Widget kanan — clock | `#cb5902` |
+| Background bar / backdrop | `#2d120a` |
+| Teks utama (orange di-lighten) | `#f8d9b6` |
+| Aksen Waybar / kernel | `#e8810c` |
+| CPU | `#e37a0d` |
+| RAM | `#d8670a` |
+| Clock | `#cb5902` |
+| Separator | `#b64c03` |
+| Urgent / disconnected | `#eea049` |
+| Aksen sekunder Umbriel | `#d36207` |
+| Border unfocused Umbriel | `#6b4a3c` |
 
 Flat: `corner_radius = 0`, shadow dimatikan, blur radius 3 (tanpa glow).
 
