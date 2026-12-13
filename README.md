@@ -26,12 +26,13 @@ install.sh
 
 ## Pasang
 
-Umbriel belum ada di repo official Arch. Pasang dari AUR:
+Umbriel v1 **sudah tersedia di repo official `extra`** (versi audit: `umbriel 1.0.0-1`, `xdg-desktop-portal-umbriel 1.0.0-2`, `noctalia 5.7.0-1`). Nggak perlu AUR.
 
 ```bash
-paru -S umbriel xdg-desktop-portal-umbriel
-paru -S noctalia        # shell opsional (launcher, panel, OSD)
+sudo pacman -S --needed umbriel xdg-desktop-portal-umbriel noctalia
 ```
+
+> `noctalia` opsional, tapi keybind `Mod` (launcher) memakainya. Tanpa Noctalia, pakai `Mod+Slash` untuk fuzzel.
 
 Lalu:
 
@@ -99,7 +100,8 @@ Di Umbriel, default `Mod+Period` adalah *window-consume-right*. Di repo ini aksi
 - `enable-bar-scroll = true` → scroll di bar pindah workspace.
 - Layout default `dwindle` (mirip Mango `tile`). Ganti `[layout] mode = "scrolling"` kalau mau layout khas Umbriel/niri.
 - Wallpaper & notifikasi tetap sinkron: `swaybg.service` → `orange.png`, Mako → palet yang sama.
-- Dependensi script: `grim`, `slurp`, `wl-clipboard`, `wf-recorder`, `playerctl`, `wpctl`, `fuzzel`, `rofimoji`, font **JetBrainsMono Nerd Font**.
+- Dependensi script: semua bisa dari pacman — detail & langkahnya di [`docs/DEPENDENCIES.md`](docs/DEPENDENCIES.md).
+- `bin/waybar-window` dan `bin/waybar-focus` memakai IPC Mango (`mmsg`) dan **tidak dipakai** config Umbriel (Waybar pakai module `umbriel/window`). Aman dibiarkan terpasang.
 
 ## Update
 
