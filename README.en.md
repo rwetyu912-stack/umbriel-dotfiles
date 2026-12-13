@@ -108,6 +108,7 @@ In Umbriel, `Mod+Period` defaults to *window-consume-right*. This repo moves it 
 - Default layout is `dwindle` (like Mango's `tile`). Change `[layout] mode = "scrolling"` for Umbriel/niri-style scrolling.
 - Wallpaper and notifications stay in sync: `swaybg.service` → `orange.png`, Mako → the same palette.
 - Screenshots (`Mod+S`, etc.) are saved to `~/Pictures/Screenshots/` and auto-copied to the clipboard as `image/png` — just press `Ctrl+V`.
+- System theme is synced too: fuzzel (also used by rofimoji), foot, GTK3/4, Mako, and Umbriel colors share the same `orange.png` palette.
 - All helper-script dependencies come from pacman — see [`docs/DEPENDENCIES.en.md`](docs/DEPENDENCIES.en.md).
 - `bin/waybar-window` and `bin/waybar-focus` use Mango IPC (`mmsg`) and are **not used** by the Umbriel config (Waybar uses `umbriel/window`). Safe to leave installed.
 

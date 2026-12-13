@@ -33,19 +33,19 @@ cross_output_switch = "focus"
 # ---------------------------------------------------------------------------
 [colors]
 background = "#2D120AFF"
-text_primary = "#F3E3D7FF"
-text_muted = "#DCBBA9FF"
+text_primary = "#F8D9B6FF"
+text_muted = "#B98567FF"
 accent_primary = "#E8810CFF"
 accent_secondary = "#D36207FF"
 warning = "#E8810CFF"
-error = "#FF8C69FF"
+error = "#EEA049FF"
 insert_hint = "#E8810C80"
 backdrop = "#2D120AFF"
 shadow = "#00000000"
 
 [colors.border]
 focused = "#E8810CFF"
-unfocused = "#6B4A3CFF"
+unfocused = "#B64C03FF"
 outer = "#2D120AFF"
 
 [colors.overview]
