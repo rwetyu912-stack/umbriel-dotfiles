@@ -77,9 +77,10 @@ for name in waybar-cpu waybar-notif waybar-window waybar-focus \
     log "script  $dest"
 done
 
-# --- Wallpaper ---
-install -Dm644 "$REPO_DIR/wallpaper/orange.png" "$HOME/wallpaper/orange.png"
-log "wallpaper $HOME/wallpaper/orange.png"
+# --- Wallpaper (semua file di wallpaper/) ---
+mkdir -p "$HOME/wallpaper"
+cp "$REPO_DIR"/wallpaper/* "$HOME/wallpaper/"
+log "wallpaper -> $HOME/wallpaper/ ($(ls "$REPO_DIR"/wallpaper | wc -l) file)"
 
 # --- Validasi & aktifkan ---
 if command -v umbriel >/dev/null 2>&1; then
